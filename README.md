@@ -12,7 +12,10 @@ C'est une interface seule : la connexion, le contact et la commande sont simulé
 
 ## La lancer
 
+Le projet est dans le dossier `Soly/`.
+
 ```bash
+cd Soly
 npm ci
 npm run dev      # http://localhost:8080
 npm run build
